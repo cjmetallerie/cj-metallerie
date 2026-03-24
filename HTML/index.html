@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>CJ Métallerie – Artisan Serrurier/Métallier Roquefort-la-Bédoule</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#111111;--acier:#1c2430;--or:#c9922a;--or-clair:#e6b84a;--gris:#8a8f96;--gris-clair:#f5f5f3;--blanc:#ffffff;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Barlow',sans-serif;background:var(--noir);color:var(--blanc);overflow-x:hidden;}
+.top-bar{background:var(--or);color:var(--noir);text-align:center;padding:10px;font-weight:600;font-size:0.9rem;letter-spacing:0.15em;text-transform:uppercase;}
+nav{position:sticky;top:0;z-index:100;background:rgba(17,17,17,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,146,42,0.25);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 5vw 10px;position:relative;}
+.nav-logo{display:flex;align-items:center;text-decoration:none;}
+.nav-links{display:flex;gap:36px;list-style:none;margin-top:8px;}
+.nav-links a{text-decoration:none;color:var(--blanc);font-weight:500;font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;position:relative;padding-bottom:4px;transition:color 0.3s;}
+.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--or);transition:width 0.3s;}
+.nav-links a:hover{color:var(--or-clair);}
+.nav-links a:hover::after{width:100%;}
+.nav-links a.active{color:var(--or);}
+.nav-links a.active::after{width:100%;}
+.btn{display:inline-block;padding:14px 36px;background:var(--or);color:var(--noir);font-family:'Barlow',sans-serif;font-weight:600;font-size:0.9rem;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;border:2px solid var(--or);transition:background 0.3s,color 0.3s;cursor:pointer;}
+.btn:hover{background:transparent;color:var(--or);}
+.btn-outline{background:transparent;color:var(--blanc);border-color:rgba(255,255,255,0.4);margin-left:12px;}
+.btn-outline:hover{background:var(--blanc);color:var(--noir);border-color:var(--blanc);}
+section{padding:100px 8vw;}
+.section-label{display:block;font-size:0.75rem;letter-spacing:0.35em;text-transform:uppercase;color:var(--or);margin-bottom:16px;}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.2;margin-bottom:20px;}
+.divider{width:60px;height:3px;background:var(--or);margin-bottom:40px;}
+footer{background:#0a0a0a;padding:40px 8vw;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(201,146,42,0.2);flex-wrap:wrap;gap:20px;}
+footer p{font-size:0.85rem;color:var(--gris);}
+footer a{color:var(--gris);text-decoration:none;font-size:0.85rem;}
+footer a:hover{color:var(--or);}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:8px;position:absolute;right:5vw;top:50%;transform:translateY(-50%);}
+.burger span{display:block;width:26px;height:2px;background:var(--blanc);transition:all 0.3s;}
+.burger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+@media(max-width:900px){
+  nav{flex-direction:row;justify-content:center;padding:10px 5vw;}
+  .nav-logo img{height:80px;}
+  .burger{display:flex;}
+  .nav-links{display:none;flex-direction:column;gap:0;margin-top:0;position:absolute;top:100%;left:0;right:0;background:rgba(17,17,17,0.98);border-top:1px solid rgba(201,146,42,0.25);padding:10px 0;}
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:14px 24px;font-size:1rem;border-bottom:1px solid rgba(255,255,255,0.05);}
+  .nav-links a::after{display:none;}
+}
+@media(max-width:600px){
+  .top-bar{font-size:0.75rem;letter-spacing:0.08em;padding:8px 12px;}
+  section{padding:60px 5vw;}
+  footer{flex-direction:column;text-align:center;gap:10px;padding:30px 5vw;}
+  .section-title{font-size:1.8rem;}
+}
+</style>
+<style>
+.hero{position:relative;height:100vh;min-height:600px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.35;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,0.3) 0%,rgba(17,17,17,0.7) 100%);}
+.hero-content{position:relative;z-index:2;max-width:800px;padding:0 20px;}
+.hero-eyebrow{font-size:0.85rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--or);margin-bottom:20px;display:block;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,7vw,5.5rem);font-weight:900;line-height:1.05;margin-bottom:24px;}
+.hero h1 span{color:var(--or);}
+.hero p{font-size:1.15rem;font-weight:300;color:rgba(255,255,255,0.75);margin-bottom:40px;line-height:1.7;}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+.services-preview{background:var(--acier);}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;}
+.service-card{background:rgba(255,255,255,0.04);padding:40px 32px;border:1px solid rgba(201,146,42,0.1);transition:background 0.3s,border-color 0.3s;position:relative;overflow:hidden;}
+.service-card::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:3px;background:var(--or);transform:scaleX(0);transform-origin:left;transition:transform 0.4s;}
+.service-card:hover{background:rgba(201,146,42,0.07);border-color:rgba(201,146,42,0.35);}
+.service-card:hover::before{transform:scaleX(1);}
+.service-icon{font-size:2.2rem;margin-bottom:20px;display:block;}
+.service-card h3{font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:14px;}
+.service-card p{font-size:0.92rem;color:rgba(255,255,255,0.6);line-height:1.7;}
+.cta-center{text-align:center;margin-top:50px;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+.hero-content>*{animation:fadeUp 0.8s ease both;}
+.hero-content .hero-eyebrow{animation-delay:0.1s;}
+.hero-content h1{animation-delay:0.3s;}
+.hero-content p{animation-delay:0.5s;}
+.hero-content .hero-btns{animation-delay:0.7s;}
+@media(max-width:600px){
+  .hero h1{font-size:2.4rem;}
+  .hero p{font-size:0.95rem;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .btn-outline{margin-left:0;}
+}
+</style>
+</head>
+<body>
+<div class="top-bar">⚒ DEVIS GRATUIT — Contactez-nous dès maintenant !</div>
+<nav>
+  <a class="nav-logo" href="index.html">
+    <img src="images/logo.png" alt="CJ Métallerie" style="height:110px;width:auto;" />
+  </a>
+  <button class="burger" id="burger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navlinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="apropos.html">À propos</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="https://videos.pexels.com/video-files/898979/898979-hd_1280_720_25fps.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Artisan Serrurier · Métallier</span>
+    <h1>L'art du <span>métal</span>,<br>la clé de votre sécurité</h1>
+    <p>Portails, pergolas, garde-corps, menuiserie aluminium — du sur-mesure<br>de qualité au juste prix, à Roquefort-la-Bédoule et alentours.</p>
+    <div class="hero-btns">
+      <a href="contact.html" class="btn">Demander un devis</a>
+      <a href="galerie.html" class="btn btn-outline">Voir nos réalisations</a>
+    </div>
+  </div>
+</section>
+<section class="services-preview">
+  <span class="section-label">Ce que nous faisons</span>
+  <h2 class="section-title">Nos services sur mesure</h2>
+  <div class="divider"></div>
+  <div class="services-grid">
+    <div class="service-card"><span class="service-icon">🚪</span><h3>Portails & Portillons</h3><p>Conception et installation de portails battants ou coulissants sur mesure, alliant esthétique et sécurité.</p></div>
+    <div class="service-card"><span class="service-icon">⚙️</span><h3>Automatismes</h3><p>Motorisation de portails et portes de garage pour faciliter votre quotidien.</p></div>
+    <div class="service-card"><span class="service-icon">🏡</span><h3>Pergolas</h3><p>Fabrication et installation de pergolas sur mesure pour profiter de votre extérieur.</p></div>
+    <div class="service-card"><span class="service-icon">🔩</span><h3>Garde-corps & Grilles</h3><p>Fabrication de garde-corps, rampants d'escalier et grilles de défense sur mesure.</p></div>
+    <div class="service-card"><span class="service-icon">🪟</span><h3>Menuiserie Métal</h3><p>Fenêtres, verrières, portes métalliques et tout ouvrage aluminium ou acier sur mesure.</p></div>
+    <div class="service-card"><span class="service-icon">🔑</span><h3>Serrurerie</h3><p>Dépannage urgent, remplacement de serrures et sécurisation de vos accès. Intervention rapide.</p></div>
+  </div>
+  <div class="cta-center">
+    <a href="services.html" class="btn">Voir tous nos services</a>
+  </div>
+</section>
+<footer>
+  <p>© 2025 CJ Métallerie — Tous droits réservés.</p>
+  <p>Artisan Serrurier / Métallier · Roquefort-la-Bédoule</p>
+  <div>
+    <a href="index.html">Accueil</a> &nbsp;·&nbsp;
+    <a href="services.html">Services</a> &nbsp;·&nbsp;
+    <a href="contact.html">Contact</a>
+  </div>
+  <div style="display:flex;gap:20px;align-items:center;">
+    <a href="https://www.facebook.com/profile.php?id=61575569755735&rdid=HmaHxbjXz4uFoP5r&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FfWFMt4Q5%2F" target="_blank" rel="noopener" style="color:#c9922a;font-size:0.9rem;display:flex;align-items:center;gap:6px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#c9922a"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook
+    </a>
+    <a href="https://www.instagram.com/cjmetallerie/" target="_blank" rel="noopener" style="color:#c9922a;font-size:0.9rem;display:flex;align-items:center;gap:6px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9922a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram
+    </a>
+  </div>
+</footer>
+<script>
+function toggleMenu(){
+  const burger=document.getElementById('burger');
+  const nav=document.getElementById('navlinks');
+  burger.classList.toggle('open');
+  nav.classList.toggle('open');
+}
+document.querySelectorAll('.nav-links a').forEach(a=>{
+  if(a.href===window.location.href) a.classList.add('active');
+  a.addEventListener('click',()=>{
+    document.getElementById('burger').classList.remove('open');
+    document.getElementById('navlinks').classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
